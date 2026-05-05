@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    overflow: hidden;
+}
+
+.app {
+    width: 440px;
+    height: 956px;
+    background: radial-gradient(56.54% 56.54% at 50% 50%, #FF5FDF 0%, #FFFDC3 43.27%, #FFF 98.08%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    position: absolute;
+    overflow: hidden;
+    border-radius: 40px;
+}
+
+.dm-sans-<dmsans> {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <100>;
+  font-style: normal;
+}
+
+.special-gothic-expanded-one-regular {
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.text {
+    width: 80%;
+    flex-direction: column;
+}
+
+.date {
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-size: 15px;
+    color: black;
+}
+
+.dailyquestion {
+    color: #000;
+    font-family: "DM Sans";
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.mytext {
+    margin: 0 auto;
+    display: block;
+
+    position: relative;
+    width: 80%;
+    height: 40vh;
+    padding: 50px;
+    font-size: 1em;
+    resize: none;
+    padding: 20px;
+
+    font-family: "DM Sans";
+    border-radius: 35px;
+    border: 2px solid #000;
+    background: rgba(255, 255, 255, 0.60);
+}
+
+.post {
+    font-family: "DM Sans";
+    font-size: 24px;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    border: 2px solid black;
+    background: white;
+    padding: 10px;
+}
+
+.private {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    appearance: none;
+    display: flex;
+    align-items: center;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+button svg {
+    width: 1em;
+    height: 1em;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 8em;
+}
+
+.footer {
+    margin-top: 2em;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    align-items: center;
+    width: 100%;
+}
